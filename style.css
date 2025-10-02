@@ -1,0 +1,74 @@
+body {
+  background-color: #F0F4F8;
+  color: #1B263B;
+  font-style: oblique;
+  font-size: 20px;
+  font-weight: 500;
+}
+.navbar {
+  background-color: #1B263B;
+}
+.navbar a {
+  color: #F0F4F8;
+}
+.btn-custom {
+  background-color: #1B263B;
+  color: #F0F4F8;
+}
+.skills-section {
+  background-color: #1B263B;
+  color: #F0F4F8;
+}
+.card {
+  border: 1px solid #1B263B;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.534);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+.card-img-top {
+  height: 200px;
+  padding: 10px;
+  border-bottom: 1px solid #1B263B;
+  background-color: #F0F4F8;
+}
+.card-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.card-text {
+  text-align: center;
+}
+.contact-btn {
+  display: block;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  padding: 12px 40px;
+  background-color: #1B263B;
+  color: #F0F4F8;
+}
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #1B263B;
+  box-shadow: 12px 12px 12px rgba(3, 2, 2, 0.534);
+}
+.form-control {
+
+    border: 1px solid #1B263B;
+}
+footer {
+  background-color: #1B263B;
+  color: #F0F4F8;
+}
+footer a {
+  color: #F0F4F8;
+  text-decoration: none;
+}
